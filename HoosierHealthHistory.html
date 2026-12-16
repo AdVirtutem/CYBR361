@@ -7824,26 +7824,12 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=dc98d054">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [2]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1">#%pip install pymupdf</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=a92a594c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [3]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [176]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1">#Importing necessary libraries</span>
@@ -7854,12 +7840,36 @@ a.anchor-link {
 </div>
 </div>
 </div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=911ba145">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h1 id="Introduction">Introduction<a class="anchor-link" href="#Introduction">¶</a></h1><p>The purpose of this research project is to assess the commmunity health data for Indiana with a specific emphasis on trend shifts after the 2020 SARS Covid-19 pandemic (Covid). This scope is a continuation on research done on the effectiveness of the lockdown measures used during that time. Fuss et al, in their 2021 article, "Covid-19 Pandemic: How Effective Are Preventative Control Measures and Is a Complete Shutdown Justified?", explain how lockdowns led to no measurable difference in mortatlity for the societies that endured them, which is reinforced by Woods and Bhattacharya's book <i>Diary of a Psychosis: How Public Health Failed Itself During Covid Mania</i> (Fuss et al., 2021). Further, another 2021 article "Impact of Covid-19 Lockdowns on Mental Health: Evidence from A Quasi- Natural Experiment in England and Scotland" looked at the different preventative measures taken between Scotland and England (two very similar populaces) which bore out a higher degree or correlation between lockdowns and negative mental health outcomes than to infection rates (Serrano-Alarcon et al.). The evidence provided from Serrano-Alarcon et al. directly lead to the premise for this research project. The health data under review encompasses 16 years of health data (2010 through 2025) for all 92 Indiana Counties. Other research on the connection between lockdowns and health outcomes have shown a vast, and enduring connection, especially in regard to mental health. For example, research by Murata et al. in 2020, during the height of the chaos, published a study showing 55% of adolescent (child) respondents showed signs of depression, 58% showed signs of prolonged grief, and 48% anxiety (p.238). Based on these findings, the hypothesis is that there will be a demonstrable, measurable shift in health outcomes from pre-covid (prior to 2020) to post-covid (2020 and after).</p>
+<p>The reason that this hypothesis needs to be tested is to further support the deontological pursuit of truth. As Woods gratuituosly provided examples of in his book, there was a significant amount of neglegence and subsequent damage caused by the ill-conceived lockdowns and prevantive controls thrust upon the general populace. The more that is understood of the exact effect that these policies caused, the more prepared the population and offcials can be to not make the same mistakes again.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=795ec75b">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h1 id="Summary">Summary<a class="anchor-link" href="#Summary">¶</a></h1><p>The data used for analysis was accessed from the University of Wisconsin Population Health Institute via their publicly accessible site <a href="https://www.countyhealthrankings.org/">https://www.countyhealthrankings.org/</a>. The data for Indiana was downloaded as Excel files and processed directly from these files. The metrics included in the data span a wide array of options. The data chosen to extract, in accordance with the scope of the project, included 'Years of Potential Life Lost Rate', 'Mentally Unhealthy Days' and 'Physically Unhealthy Days'. 'Years of Potential Life Lost Rate', or YPLL, is a measure of premature death, calculating the person's age as a difference from the average lifespan, then averaging it per 100,000 people. This means that a YPLL rate of 5,000 years is applied for every 100,000 people, in that 5,000 years are lost to premature death for every 100,000 people. The cause of death is not taken into consideration. The 'Mentally Unhealthy Days' and 'Physically Unhealthy Days' are a measure of days per year reported as being too unwell to function normally, as an average per person (University of Wisconsin).</p>
+<p>The excel file data was extracted using openpyxl and virtualized for processing. For any empty values, the mean of the other, same year, data was calculated and submitted in its place. This should inherently remove any up or down bias while pushing the data towards the already-defined mean.</p>
+</div>
+</div>
+</div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=85bdd38c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [4]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [177]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="sd">'''</span>
@@ -7949,17 +7959,24 @@ a.anchor-link {
                                 <span class="n">colToKeep</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">colToKeep</span><span class="p">[:</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span>
 
                                 <span class="c1">#unpack the sheet values to get out of the openpyxl type, cut out None values</span>
-                                <span class="n">vals</span> <span class="o">=</span> <span class="p">[</span><span class="n">cell</span><span class="o">.</span><span class="n">value</span> <span class="k">for</span> <span class="n">cell</span> <span class="ow">in</span> <span class="n">sheet</span><span class="p">[</span><span class="n">colToKeep</span><span class="p">]]</span>
-                                
+                                <span class="n">vals</span> <span class="o">=</span> <span class="p">[</span><span class="n">cell</span><span class="o">.</span><span class="n">value</span> <span class="k">for</span> <span class="n">cell</span> <span class="ow">in</span> <span class="n">sheet</span><span class="p">[</span><span class="n">colToKeep</span><span class="p">]][</span><span class="mi">3</span><span class="p">:</span><span class="mi">95</span><span class="p">]</span>
+                                <span class="k">try</span><span class="p">:</span>
+                                    <span class="n">vals2</span> <span class="o">=</span> <span class="p">[</span><span class="nb">float</span><span class="p">(</span><span class="n">val</span><span class="p">)</span> <span class="k">for</span> <span class="n">val</span> <span class="ow">in</span> <span class="n">vals</span> <span class="k">if</span> <span class="n">val</span> <span class="o">!=</span> <span class="kc">None</span><span class="p">]</span> <span class="c1"># take only cells filled with pertinent data</span>
+                                    <span class="n">mean</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">vals2</span><span class="p">))</span>
+                                    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">vals</span><span class="p">)):</span>
+                                        <span class="k">if</span> <span class="n">vals</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">==</span> <span class="kc">None</span><span class="p">:</span>
+                                            <span class="n">vals</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">mean</span>
+                                <span class="k">except</span><span class="p">:</span>
+                                    <span class="n">vals</span> <span class="o">=</span> <span class="n">vals</span>
                                 <span class="c1">#debugging</span>
                                 <span class="c1">#print(f'Found for {year} : Col {colToKeep} - {curVal}, length {len(vals)}')</span>
                                 
                                 <span class="c1">#Creates new dictionary key if it hasn't been created yet, otherwise append the data</span>
                                 <span class="k">if</span> <span class="n">year</span> <span class="ow">in</span> <span class="n">extData</span><span class="o">.</span><span class="n">keys</span><span class="p">():</span>
-                                       <span class="n">extData</span><span class="p">[</span><span class="n">year</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">vals</span><span class="p">[</span><span class="o">-</span><span class="mi">93</span><span class="p">:])</span> <span class="c1">#skip the first two rows of data - headers</span>
+                                       <span class="n">extData</span><span class="p">[</span><span class="n">year</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">vals</span><span class="p">)</span> 
                                 <span class="k">else</span><span class="p">:</span>
                                     <span class="n">extData</span><span class="p">[</span><span class="n">year</span><span class="p">]</span> <span class="o">=</span> <span class="nb">list</span><span class="p">()</span>
-                                    <span class="n">extData</span><span class="p">[</span><span class="n">year</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">vals</span><span class="p">[</span><span class="o">-</span><span class="mi">93</span><span class="p">:])</span> <span class="c1">#skip the first two rows of data - headers            </span>
+                                    <span class="n">extData</span><span class="p">[</span><span class="n">year</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">vals</span><span class="p">)</span>            
                         <span class="n">rowCount</span> <span class="o">+=</span> <span class="mi">1</span>
                     <span class="n">rowCount</span> <span class="o">+=</span> <span class="mi">1</span>    
             <span class="k">else</span><span class="p">:</span>
@@ -7986,13 +8003,43 @@ a.anchor-link {
 <span class="n">all_Data</span> <span class="o">=</span> <span class="n">extract_Full_data</span><span class="p">()</span>
 
 
-<span class="c1"># Test all_Data</span>
-<span class="c1">#for year in all_Data.keys():</span>
-<span class="c1">#    if year == '2020':</span>
+<span class="c1">#Test all_Data</span>
+<span class="c1">#for year in sorted(all_Data.keys()):</span>
 <span class="c1">#        for i in range(len(all_Data[year])):</span>
-<span class="c1">#            print(f'Year: {year}, Column {i}: {all_Data[year][i][0:5]}')</span>
+<span class="c1">#            if len(all_Data[year][i]) != 90:</span>
+<span class="c1">#                print(f'Year: {year}, Column {i}: {len(all_Data[year][i])}')</span>
 </pre></div>
 </div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d6c381f5">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h4 id="Summary-Continued">Summary Continued<a class="anchor-link" href="#Summary-Continued">¶</a></h4><p>Due to the fact that Indiana has 92 counties, the need to aggregate these counties arises to provide useful results. The Indiana Department of Workforce Devlopement uses input from local leaders to dissect Indiana into 12 economic regions. This regional breakdown will be used to summarize the data into more concise and intelligible visuals. This regional breakdown is not meant to provide insight into the relevance of economic opportuinty on the results, as that is outside of the scope of this research paper. This map is being used to cluster the data for a concise analysis.</p>
+<p>Figure 1 shows the map along with the mean yearly data by region. The colors were imitated to plot the regions based on those assigned in the Indiana Department of Workforce Devlopment map (various shades required extra care).</p>
+<table>
+<caption> Figure 1 - County Clustering
+    <tr>
+<th>Dept of Workforce Development Map </th>
+</tr>
+<tr>
+<td><img alt="No description has been provided for this image" height="800" src="./RegionalMap.png" width="620"/> </td>
+</tr>
+</caption></table>
+<table>
+<tr>
+<th> Mean Yearly Data by Region </th>
+</tr>
+<tr>
+<td><img alt="No description has been provided for this image" height="800" src="./plots/AllYearsMeansByregion.png" width="620"/></td>
+</tr>
+</table>
+<p>The region values were calculated as a mean of the resident counties' values.</p>
 </div>
 </div>
 </div>
@@ -8001,7 +8048,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [5]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [178]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Display Department of Worforce Development breakdown of Counties</span>
@@ -8024,10 +8071,10 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [6]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [194]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="sd">''' Break Data into regions from counties'''</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="sd">'''Amalgamize Data into regions from counties'''</span>
 <span class="n">regions</span> <span class="o">=</span> <span class="p">{</span>
     <span class="mi">1</span> <span class="p">:</span> <span class="p">(</span><span class="s1">'Lake'</span><span class="p">,</span> <span class="s1">'Porter'</span><span class="p">,</span> <span class="s1">'LaPorte'</span><span class="p">,</span> <span class="s1">'Newton'</span><span class="p">,</span> <span class="s1">'Jasper'</span><span class="p">,</span> <span class="s1">'Starke'</span><span class="p">,</span><span class="s1">'Pulaski'</span><span class="p">),</span>
     <span class="mi">2</span> <span class="p">:</span> <span class="p">(</span><span class="s1">'St. Joseph'</span><span class="p">,</span> <span class="s1">'Elkhart'</span><span class="p">,</span> <span class="s1">'Marshall'</span><span class="p">,</span> <span class="s1">'Kosciusko'</span><span class="p">),</span>
@@ -8063,7 +8110,7 @@ a.anchor-link {
 
 <span class="k">def</span><span class="w"> </span><span class="nf">sortDataIntoRegions</span><span class="p">(</span><span class="n">dataDict</span><span class="p">,</span> <span class="n">regionDict</span><span class="p">):</span>
     <span class="n">regionData</span> <span class="o">=</span> <span class="p">{}</span>
-    <span class="k">for</span> <span class="n">year</span> <span class="ow">in</span> <span class="n">dataDict</span><span class="p">:</span>
+    <span class="k">for</span> <span class="n">year</span> <span class="ow">in</span> <span class="n">dataDict</span><span class="o">.</span><span class="n">keys</span><span class="p">():</span>
         <span class="n">regionData</span><span class="p">[</span><span class="n">year</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
         <span class="k">for</span> <span class="n">region</span> <span class="ow">in</span> <span class="n">regionDict</span><span class="p">:</span>
             <span class="n">counties</span> <span class="o">=</span> <span class="n">regionDict</span><span class="p">[</span><span class="n">region</span><span class="p">]</span>
@@ -8078,87 +8125,13 @@ a.anchor-link {
 <span class="n">regionData</span> <span class="o">=</span> <span class="n">sortDataIntoRegions</span><span class="p">(</span><span class="n">all_Data</span><span class="p">,</span> <span class="n">regions</span><span class="p">)</span>
 
 <span class="c1">#Test regionData</span>
-<span class="c1">#for k in regionData:</span>
-<span class="c1">#    print(f"Year: {k}")</span>
-<span class="c1">#    for region in regionData[k]:</span>
-<span class="c1">#        print(f" {[region[1][0][0]]}")</span>
+<span class="c1">#for k in sorted(regionData.keys()):</span>
+    <span class="c1">#print(f"Year: {k}")</span>
+    <span class="c1">#for vals in regionData[k]:</span>
+        <span class="c1">#print(f" {len(vals[1])}")</span>
 </pre></div>
 </div>
 </div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5f52fb73">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="County-Aggregation">County Aggregation<a class="anchor-link" href="#County-Aggregation">¶</a></h1><p>Due to the fact that Indiana has 92 counties, the need to aggregate these counties arises to provide useful results. The Indiana Department of Workforce Devlopement uses input from local leaders to dissect Indiana into 12 economic regions. This regional breakdown will be used to summarize the data into more concise and intelligible visuals. This regional breakdown is not meant to provide insight into the relevance of economic opportuinty on the results, as that is outside of the scope of this research paper. This map is being used to cluster the data for a concise analysis.</p>
-<p>The below shows the relevant map along with the mean yearly data by region. The colors were imitated to plot the regions based on those assigned in the Indiana Department of Workforce Devlopment map (various shades required extra care).</p>
-<table>
-<caption> Figure 1 - County Clustering
-    <tr>
-<th>Dept of Workforce Development Map </th>
-</tr>
-<tr>
-<td><img alt="No description has been provided for this image" height="800" src="./RegionalMap.png" width="620"/> </td>
-</tr>
-</caption></table>
-<table>
-<tr>
-<th> Mean Yearly Data by Region </th>
-</tr>
-<tr>
-<td><img alt="No description has been provided for this image" height="800" src="./plots/AllYearsMeansByregion.png" width="620"/></td>
-</tr>
-</table>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ba02c23e">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Yearly-Data-by-Region">Yearly Data by Region<a class="anchor-link" href="#Yearly-Data-by-Region">¶</a></h2><p>Below is the yearly breakdown of the Years of Potential Life Lost, Mentally Unhealthy Days, and Physically Unhealthy Days. The first metric, 'Years of Potential Life Lost Rate', is a measure of premature deaths calculated to account for the difference of the individuals age from the average life expectancy. It is measured as a rate per 100,000 people. The next two metrics, Mentally and Physically Unhealthy Days, are the average number of days the an individual is too unwell, mentally or physically, to function normally. They are measured as average days per person per year.</p>
-<table id="YearlyData">
-<caption> Figure 2 - Data by Year by Region </caption>
-<tr>
-<td><img alt="No description has been provided for this image" src="./plots/2010RegionData.png"/></td>
-<td><img alt="No description has been provided for this image" src="./plots/2011RegionData.png"/></td>
-</tr>
-<tr>
-<td><img alt="No description has been provided for this image" src="./plots/2012RegionData.png"/></td>
-<td><img alt="No description has been provided for this image" src="./plots/2013RegionData.png"/></td>
-</tr>
-<tr>
-<td><img alt="No description has been provided for this image" src="./plots/2014RegionData.png"/></td>
-<td><img alt="No description has been provided for this image" src="./plots/2015RegionData.png"/></td>
-</tr>
-<tr>
-<td><img alt="No description has been provided for this image" src="./plots/2016RegionData.png"/></td>
-<td><img alt="No description has been provided for this image" src="./plots/2017RegionData.png"/></td>
-</tr>
-<tr>
-<td><img alt="No description has been provided for this image" src="./plots/2018RegionData.png"/></td>
-<td><img alt="No description has been provided for this image" src="./plots/2019RegionData.png"/></td>
-</tr>
-<tr>
-<td><img alt="No description has been provided for this image" src="./plots/2020RegionData.png"/></td>
-<td><img alt="No description has been provided for this image" src="./plots/2021RegionData.png"/></td>
-</tr>
-<tr>
-<td><img alt="No description has been provided for this image" src="./plots/2022RegionData.png"/></td>
-<td><img alt="No description has been provided for this image" src="./plots/2023RegionData.png"/></td>
-</tr>
-<tr>
-<td><img alt="No description has been provided for this image" src="./plots/2024RegionData.png"/></td>
-<td><img alt="No description has been provided for this image" src="./plots/2025RegionData.png"/></td>
-</tr>
-</table></div>
 </div>
 </div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=b4df1fd9">
@@ -8166,7 +8139,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [180]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="sd">''' </span>
@@ -8195,6 +8168,7 @@ a.anchor-link {
                 <span class="k">for</span> <span class="n">vals</span> <span class="ow">in</span> <span class="n">regionData</span><span class="p">[</span><span class="mi">1</span><span class="p">:]:</span>
                     <span class="n">extVals</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">num</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="k">for</span> <span class="n">num</span> <span class="ow">in</span> <span class="n">vals</span> <span class="k">if</span> <span class="n">num</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">])</span>
                     <span class="n">extMean</span> <span class="o">=</span> <span class="nb">round</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">extVals</span><span class="p">),</span><span class="mi">2</span><span class="p">)</span>
+                    <span class="c1">#replace any empty data points with the mean (there were no empty points found)</span>
                     <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">extVals</span><span class="p">)):</span>
                         <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">isnan</span><span class="p">(</span><span class="n">extVals</span><span class="p">[</span><span class="n">j</span><span class="p">]):</span>
                             <span class="n">extVals</span><span class="p">[</span><span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="n">extMean</span>    
@@ -8228,12 +8202,42 @@ a.anchor-link {
 </div>
 </div>
 </div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5c5fb750">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h1 id="Methodology">Methodology<a class="anchor-link" href="#Methodology">¶</a></h1><p>The goal of this project is to provide an analysis of trends based on the timeline of the Covid-19 pandemic. The first step was to model the trends. Figure 3 shows the regression modeling for the 3 metrics.</p>
+<table id="FullModels">
+<caption> Figure 3 - Regression Models based on mean per year </caption>
+<tr>
+<th> Degrees 2-6 </th>
+<th> Best Fit </th>
+</tr>
+<tr>
+<td><img alt="No description has been provided for this image" src="./plots/YPLLKmodels.png"/></td>
+<td><img alt="No description has been provided for this image" src="./plots/YPLLmodel4.png"/></td>
+</tr>
+<tr>
+<td><img alt="No description has been provided for this image" src="./plots/MUDKModels.png"/></td>
+<td><img alt="No description has been provided for this image" src="./plots/MUDModel3.png"/></td>
+</tr>
+<tr>
+<td><img alt="No description has been provided for this image" src="./plots/PUDKModels.png"/></td>
+<td><img alt="No description has been provided for this image" src="./plots/PUDModel3.png"/></td>
+</tr>
+</table>
+</div>
+</div>
+</div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=ea254933">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [8]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="sd">''' Graph all years of data, by region, for each of the three metrics. '''</span>
@@ -8297,29 +8301,12 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=c8769424">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=cd0f0976">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [9]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Isolate data from 2010 to 2020 for each of the three metrics and graph them by region.</span>
-
-<span class="c1">#genGraphsAllYears(regionData,'2010-2017MeansByRegion.png',startYear=2010, endYear=2017)</span>
-<span class="c1">#genGraphsAllYears(regionData,'2018-2025MeansByRegion.png',startYear=2018, endYear=2025)</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=2741fd22">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [10]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Test Fits</span>
@@ -8400,12 +8387,12 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=2eca5f31">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=4de85f22">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [11]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="sd">'''</span>
@@ -8460,135 +8447,14 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=b2fea872">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="sd">'''</span>
-<span class="sd">2010-2017</span>
-<span class="sd">'''</span>
-<span class="n">xValsBot</span> <span class="o">=</span> <span class="n">xVals</span><span class="p">[:</span><span class="mi">8</span><span class="p">]</span>
-<span class="n">ypllValsBot</span> <span class="o">=</span> <span class="n">ypllVals</span><span class="p">[:</span><span class="mi">8</span><span class="p">]</span>
-<span class="n">mudValsBot</span> <span class="o">=</span> <span class="n">mudVals</span><span class="p">[:</span><span class="mi">8</span><span class="p">]</span>
-<span class="n">pudValsBot</span> <span class="o">=</span> <span class="n">pudVals</span><span class="p">[:</span><span class="mi">8</span><span class="p">]</span>
-<span class="n">dgs</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">,</span><span class="mi">5</span><span class="p">]</span>
-<span class="c1"># Test Regression Fit for YPLL for years 2010-2017</span>
-<span class="c1">#testModelFit(xValsBot, ypllValsBot,dgs,'YPLL K Test 2010-2017','YPLLKModelsBottomHalf.png')</span>
-<span class="c1">#plotBestFit(xValsBot,ypllValsBot,3,'Cubic Fit','Mean YPLL','Cubic Regression Model by Mean YPLL 2010-2017','YPLLModel3BottomHalf.png')</span>
-
-<span class="c1">#Test Regression fit for Mentally Unhealthy Days</span>
-
-<span class="c1">#testModelFit(xValsBot, mudValsBot,dgs,'Mentally Unhealthy Days K Test 2010-2017','MUDKModelsBottomHalf.png')</span>
-<span class="c1">#plotBestFit(xValsBot,mudValsBot,3,'Cubic Fit','Mean Mentally Unhealthy Days','Cubic Regression model Fit for Mean Mentally Unhealthy Days 2010-2027','MUDModel3BottomHalf.png')</span>
-
-
-<span class="c1">#Test Regression fit for Physically unhealthy days</span>
-
-<span class="c1">#testModelFit(xValsBot, pudValsBot,dgs,'Physically Unhealthy Days K Test 2010-2017','PUDKModelsBottomHalf.png')</span>
-<span class="c1">#plotBestFit(xValsBot,pudValsBot,2,'Quadratic Fit', 'Mean Physically Unhealthy Days','Quadratic Regression model Fit for Mean Physically Unhealthy Days 2010-2027','PUDModel3BottomHalf.png')</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=17ef2fc9">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="sd">'''</span>
-<span class="sd">2018-2025</span>
-<span class="sd">'''</span>
-<span class="n">xValsTop</span> <span class="o">=</span> <span class="n">xVals</span><span class="p">[</span><span class="mi">8</span><span class="p">:]</span>
-<span class="n">ypllValsTop</span> <span class="o">=</span> <span class="n">ypllVals</span><span class="p">[</span><span class="mi">8</span><span class="p">:]</span>
-<span class="n">mudValsTop</span> <span class="o">=</span> <span class="n">mudVals</span><span class="p">[</span><span class="mi">8</span><span class="p">:]</span>
-<span class="n">pudValsTop</span> <span class="o">=</span> <span class="n">pudVals</span><span class="p">[</span><span class="mi">8</span><span class="p">:]</span>
-<span class="n">dgs</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">,</span><span class="mi">5</span><span class="p">]</span>
-
-<span class="c1"># Test Regression Fit for YPLL for years 2010-2017</span>
-<span class="c1">#testModelFit(xValsTop, ypllValsTop,dgs,'YPLL K Test 2018-2025','YPLLKModelsTopHalf.png')</span>
-<span class="sd">'''</span>
-<span class="sd">plotBestFit(xValsTop,</span>
-<span class="sd">            ypllValsTop,</span>
-<span class="sd">            3,</span>
-<span class="sd">            'Cubic Fit',</span>
-<span class="sd">            'Mean YPLL',</span>
-<span class="sd">            'Cubic Regression Model by Mean YPLL 2018-2025',</span>
-<span class="sd">            'YPLLModel3TopHalf.png')</span>
-
-<span class="sd">#Test Regression fit for Mentally Unhealthy Days</span>
-
-<span class="sd">#testModelFit(xValsTop, mudValsTop,dgs,'Mentally Unhealthy Days K Test 2018-2025','MUDKModelsTopHalf.png')</span>
-<span class="sd">plotBestFit(xValsTop,</span>
-<span class="sd">            mudValsTop,</span>
-<span class="sd">            1,</span>
-<span class="sd">            'Linear Fit',</span>
-<span class="sd">            'Mean Mentally Unhealthy Days',</span>
-<span class="sd">            'Linear Regression model Fit for Mean Mentally Unhealthy Days 2018-2025',</span>
-<span class="sd">            'MUDModel1TopHalf.png')</span>
-
-
-<span class="sd">#Test Regression fit for Physically unhealthy days</span>
-
-<span class="sd">#testModelFit(xValsTop, pudValsTop,dgs,'Physically Unhealthy Days K Test 2018-2025','PUDKModelsTopHalf.png')</span>
-
-<span class="sd">plotBestFit(xValsTop,</span>
-<span class="sd">            pudValsTop,3,'Cubic Fit', </span>
-<span class="sd">            'Mean Physically Unhealthy Days by year 2018-2025',</span>
-<span class="sd">            'Cubic Regression model Fit for Mean Physically Unhealthy Days',</span>
-<span class="sd">            'PUDModel3TopHalf.png')</span>
-<span class="sd">'''</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[13]:</div>
-<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain" tabindex="0">
-<pre>"\nplotBestFit(xValsTop,\n            ypllValsTop,\n            3,\n            'Cubic Fit',\n            'Mean YPLL',\n            'Cubic Regression Model by Mean YPLL 2018-2025',\n            'YPLLModel3TopHalf.png')\n\n#Test Regression fit for Mentally Unhealthy Days\n\n#testModelFit(xValsTop, mudValsTop,dgs,'Mentally Unhealthy Days K Test 2018-2025','MUDKModelsTopHalf.png')\nplotBestFit(xValsTop,\n            mudValsTop,\n            1,\n            'Linear Fit',\n            'Mean Mentally Unhealthy Days',\n            'Linear Regression model Fit for Mean Mentally Unhealthy Days 2018-2025',\n            'MUDModel1TopHalf.png')\n\n\n#Test Regression fit for Physically unhealthy days\n\n#testModelFit(xValsTop, pudValsTop,dgs,'Physically Unhealthy Days K Test 2018-2025','PUDKModelsTopHalf.png')\n\nplotBestFit(xValsTop,\n            pudValsTop,3,'Cubic Fit', \n            'Mean Physically Unhealthy Days by year 2018-2025',\n            'Cubic Regression model Fit for Mean Physically Unhealthy Days',\n            'PUDModel3TopHalf.png')\n"</pre>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e23b0249">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=58cea6c8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Comparing-Trends">Comparing Trends<a class="anchor-link" href="#Comparing-Trends">¶</a></h1><p>The state mean for each metric was split into two ranges 2010-2017 and 2018-2025. Each range consists of 8 years worth of data. They were modeled and prescribed a best fit regression model. These are the K test results and the subsequent 'Best Fit' regression model for the data. Note the changes in the y-label spread from group to group. For example, the Mentally Unhealthy Days for 2010 - 2017 ranges from 3.0 - 4.0 days, but for 2018 - 2025 it ranges from 4.0 - 6.0 days. Physically Unhealthy Days follows a similar range increase.</p>
-<table id="FullModels">
-<caption> Figure 3 - Regression Models based on mean per year </caption>
-<tr>
-<th> Degrees 2-6 </th>
-<th> Best Fit </th>
-</tr>
-<tr>
-<td><img alt="No description has been provided for this image" src="./plots/YPLLKmodels.png"/></td>
-<td><img alt="No description has been provided for this image" src="./plots/YPLLmodel4.png"/></td>
-</tr>
-<tr>
-<td><img alt="No description has been provided for this image" src="./plots/MUDKModels.png"/></td>
-<td><img alt="No description has been provided for this image" src="./plots/MUDModel3.png"/></td>
-</tr>
-<tr>
-<td><img alt="No description has been provided for this image" src="./plots/PUDKModels.png"/></td>
-<td><img alt="No description has been provided for this image" src="./plots/PUDModel3.png"/></td>
-</tr>
-</table>
+<h4 id="Methodology-Conitnued">Methodology Conitnued<a class="anchor-link" href="#Methodology-Conitnued">¶</a></h4><p>The time and resources needed to break the data into equal sections and test each 2-, or 4-year section was outside of the ability of this project. In an attempt to imitate this approach, the state mean for each metric was split into two, half, ranges: 2010 through 2017 and 2018 through 2025. Each range consists of 8 years worth of data. Figures 3 and 4 show the K test results and the subsequent 'Best Fit' regression model for the data. Figure 3 shows the fitting based on the whole range, whereas Figure 4 shows the split-range results. Figure 4 shows the county breakdown first, then the yearly mean. Note the changes in the y-label spread from group to group. For example, the Mentally Unhealthy Days for 2010 through 2017 ranges from 3.0 to 4.0 days, but for 2018 through 2025 it ranges from 4.0 to 6.0 days. YPLL and Physically Unhealthy Days follow a similar increase.</p>
 <br/>
 <br/>
 <br/>
@@ -8630,27 +8496,201 @@ a.anchor-link {
 </div>
 </div>
 </div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=b0cc2c72">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="sd">'''</span>
+<span class="sd">2010-2017</span>
+<span class="sd">'''</span>
+<span class="n">xValsBot</span> <span class="o">=</span> <span class="n">xVals</span><span class="p">[:</span><span class="mi">8</span><span class="p">]</span>
+<span class="n">ypllValsBot</span> <span class="o">=</span> <span class="n">ypllVals</span><span class="p">[:</span><span class="mi">8</span><span class="p">]</span>
+<span class="n">mudValsBot</span> <span class="o">=</span> <span class="n">mudVals</span><span class="p">[:</span><span class="mi">8</span><span class="p">]</span>
+<span class="n">pudValsBot</span> <span class="o">=</span> <span class="n">pudVals</span><span class="p">[:</span><span class="mi">8</span><span class="p">]</span>
+<span class="n">dgs</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">,</span><span class="mi">5</span><span class="p">]</span>
+<span class="c1"># Test Regression Fit for YPLL for years 2010-2017</span>
+<span class="c1">#testModelFit(xValsBot, ypllValsBot,dgs,'YPLL K Test 2010-2017','YPLLKModelsBottomHalf.png')</span>
+<span class="c1">#plotBestFit(xValsBot,ypllValsBot,3,'Cubic Fit','Mean YPLL','Cubic Regression Model by Mean YPLL 2010-2017','YPLLModel3BottomHalf.png')</span>
+
+<span class="c1">#Test Regression fit for Mentally Unhealthy Days</span>
+
+<span class="c1">#testModelFit(xValsBot, mudValsBot,dgs,'Mentally Unhealthy Days K Test 2010-2017','MUDKModelsBottomHalf.png')</span>
+<span class="c1">#plotBestFit(xValsBot,mudValsBot,3,'Cubic Fit','Mean Mentally Unhealthy Days','Cubic Regression model Fit for Mean Mentally Unhealthy Days 2010-2017','MUDModel3BottomHalf.png')</span>
+
+
+<span class="c1">#Test Regression fit for Physically unhealthy days</span>
+
+<span class="c1">#testModelFit(xValsBot, pudValsBot,dgs,'Physically Unhealthy Days K Test 2010-2017','PUDKModelsBottomHalf.png')</span>
+<span class="c1">#plotBestFit(xValsBot,pudValsBot,2,'Quadratic Fit', 'Mean Physically Unhealthy Days','Quadratic Regression model Fit for Mean Physically Unhealthy Days 2010-2017','PUDModel3BottomHalf.png')</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=d6a9b1a8">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="sd">'''</span>
+<span class="sd">2018-2025</span>
+<span class="sd">'''</span>
+<span class="n">xValsTop</span> <span class="o">=</span> <span class="n">xVals</span><span class="p">[</span><span class="mi">8</span><span class="p">:]</span>
+<span class="n">ypllValsTop</span> <span class="o">=</span> <span class="n">ypllVals</span><span class="p">[</span><span class="mi">8</span><span class="p">:]</span>
+<span class="n">mudValsTop</span> <span class="o">=</span> <span class="n">mudVals</span><span class="p">[</span><span class="mi">8</span><span class="p">:]</span>
+<span class="n">pudValsTop</span> <span class="o">=</span> <span class="n">pudVals</span><span class="p">[</span><span class="mi">8</span><span class="p">:]</span>
+<span class="n">dgs</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">,</span><span class="mi">5</span><span class="p">]</span>
+
+<span class="c1"># Test Regression Fit for YPLL for years 2010-2017</span>
+<span class="c1">#testModelFit(xValsTop, ypllValsTop,dgs,'YPLL K Test 2018-2025','YPLLKModelsTopHalf.png')</span>
+
+<span class="c1">#plotBestFit(xValsTop,</span>
+            <span class="c1">#ypllValsTop,</span>
+            <span class="c1">#3,</span>
+            <span class="c1">#'Cubic Fit',</span>
+            <span class="c1">#'Mean YPLL',</span>
+            <span class="c1">#'Cubic Regression Model by Mean YPLL 2018-2025',</span>
+            <span class="c1">#'YPLLModel3TopHalf.png')</span>
+
+<span class="c1">#Test Regression fit for Mentally Unhealthy Days</span>
+
+<span class="c1">#testModelFit(xValsTop, mudValsTop,dgs,'Mentally Unhealthy Days K Test 2018-2025','MUDKModelsTopHalf.png')</span>
+<span class="c1">#plotBestFit(xValsTop,</span>
+           <span class="c1"># mudValsTop,</span>
+           <span class="c1"># 1,</span>
+           <span class="c1"># 'Linear Fit',</span>
+           <span class="c1"># 'Mean Mentally Unhealthy Days',</span>
+            <span class="c1">#'Linear Regression model Fit for Mean Mentally Unhealthy Days 2018-2025',</span>
+            <span class="c1">#'MUDModel1TopHalf.png')</span>
+
+
+<span class="c1">#Test Regression fit for Physically unhealthy days</span>
+
+<span class="c1">#testModelFit(xValsTop, pudValsTop,dgs,'Physically Unhealthy Days K Test 2018-2025','PUDKModelsTopHalf.png')</span>
+
+<span class="c1">#plotBestFit(xValsTop,</span>
+            <span class="c1">#pudValsTop,3,'Cubic Fit', </span>
+            <span class="c1">#'Mean Physically Unhealthy Days by year 2018-2025',</span>
+            <span class="c1">#'Cubic Regression model Fit for Mean Physically Unhealthy Days',</span>
+            <span class="c1">#'PUDModel3TopHalf.png')</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=34e55a15">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Isolate data from 2010 to 2017, and 2018-25 for each of the three metrics and graph them by region.</span>
+
+<span class="c1">#genGraphsAllYears(regionData,'2010-2017MeansByRegion.png',startYear=2010, endYear=2017)</span>
+<span class="c1">#genGraphsAllYears(regionData,'2018-2025MeansByRegion.png',startYear=2018, endYear=2025)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c1918dad">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h4 id="Methodology-Continued">Methodology Continued<a class="anchor-link" href="#Methodology-Continued">¶</a></h4><p>The next step was to develop a classification algorithm to analyze how mental and physical health affected the YPLL rate. To help determine a correlation between the three metrics, the mean Years of Potential Life Lost Rate, Mentally Unhealthy Days, and Physcially Unhealthy Days were graphed together to show the change over time. Per the legend, the circles represent the Mentally Unhealthy Days, while the diamonds represent Physcially Unhealthy Days, each year represented by a different color.</p>
+<table>
+<caption>Figure 5 - Relational Graph
+    <tr>
+<th> Mean YPLL by Unhealthy Days </th>
+</tr>
+<tr>
+<td><image src="./plots/YPLLbyDays.png"/></td>
+</tr>
+</caption></table>
+<p>Further, a K-Nearest Neighbor function was run to test how well trained data could label whether the datapoint was post-covid (2020 or later). Run with a range of values for K, 1-4, to analyze the realtional results.</p>
+<pre><code>                k = 1
+                Average of 10, 80/20 splits using KNN (k=1)
+                    Accuracy = 0.694
+                    Sensitivity = 0.749
+                    Specificity = 0.6
+                    Pos. Pred. Val. = 0.761
+                Average of LOO testing using KNN (k=1)
+                    Accuracy = 0.721
+                    Sensitivity = 0.775
+                    Specificity = 0.632
+                    Pos. Pred. Val. = 0.778
+                k = 2
+                Average of 10, 80/20 splits using KNN (k=2)
+                    Accuracy = 0.609
+                    Sensitivity = 0.535
+                    Specificity = 0.734
+                    Pos. Pred. Val. = 0.774
+                Average of LOO testing using KNN (k=2)
+                    Accuracy = 0.633
+                    Sensitivity = 0.554
+                    Specificity = 0.764
+                    Pos. Pred. Val. = 0.797
+                k = 3
+                Average of 10, 80/20 splits using KNN (k=3)
+                    Accuracy = 0.652
+                    Sensitivity = 0.73
+                    Specificity = 0.52
+                    Pos. Pred. Val. = 0.721
+                Average of LOO testing using KNN (k=3)
+                    Accuracy = 0.661
+                    Sensitivity = 0.747
+                    Specificity = 0.518
+                    Pos. Pred. Val. = 0.721
+                k = 4
+                Average of 10, 80/20 splits using KNN (k=4)
+                    Accuracy = 0.624
+                    Sensitivity = 0.62
+                    Specificity = 0.631
+                    Pos. Pred. Val. = 0.741
+                Average of LOO testing using KNN (k=4)
+                    Accuracy = 0.64
+                    Sensitivity = 0.651
+                    Specificity = 0.621
+                    Pos. Pred. Val. = 0.741
+</code></pre>
+</div>
+</div>
+</div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=33dab77e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">colors</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'red'</span><span class="p">,</span> <span class="s1">'orange'</span><span class="p">,</span> <span class="s1">'yellow'</span><span class="p">,</span> <span class="s1">'green'</span><span class="p">,</span> <span class="s1">'blue'</span><span class="p">,</span><span class="s1">'indigo'</span><span class="p">,</span><span class="s1">'turquoise'</span><span class="p">,</span><span class="s1">'brown'</span><span class="p">,</span> 
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1">#Graph YPLL by Unhealthy Days</span>
+
+<span class="n">colors</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'red'</span><span class="p">,</span> <span class="s1">'orange'</span><span class="p">,</span> <span class="s1">'yellow'</span><span class="p">,</span> <span class="s1">'green'</span><span class="p">,</span> <span class="s1">'blue'</span><span class="p">,</span><span class="s1">'indigo'</span><span class="p">,</span><span class="s1">'turquoise'</span><span class="p">,</span><span class="s1">'brown'</span><span class="p">,</span> 
           <span class="s1">'orangered'</span><span class="p">,</span> <span class="s1">'gold'</span><span class="p">,</span> <span class="s1">'olive'</span><span class="p">,</span> <span class="s1">'deepskyblue'</span><span class="p">,</span> <span class="s1">'magenta'</span><span class="p">,</span> <span class="s1">'teal'</span><span class="p">,</span><span class="s1">'lime'</span><span class="p">,</span><span class="s1">'goldenrod'</span><span class="p">]</span>
 <span class="n">mudXV</span> <span class="o">=</span> <span class="n">mudVals</span>
 <span class="n">pudXV</span><span class="o">=</span> <span class="n">pudVals</span>
 <span class="n">keys</span> <span class="o">=</span> <span class="p">[</span><span class="o">*</span><span class="n">all_Data</span><span class="o">.</span><span class="n">keys</span><span class="p">()]</span>
 <span class="n">keys</span><span class="o">.</span><span class="n">sort</span><span class="p">()</span>
-<span class="c1">#for i in range(len(mudXV)):</span>
-    <span class="c1">#plt.scatter(mudXV[i],ypllVals[i],label=f'{keys[i]}\nMental', color=colors[i])</span>
-    <span class="c1">#plt.scatter(pudXV[i],ypllVals[i],label=f'Physical', color=colors[i], marker='d')</span>
-<span class="c1">#plt.legend(ncols =2, loc='upper center', bbox_to_anchor=(1.17,1.01), fontsize='x-small', title = 'Year/Symbol')</span>
-<span class="c1">#plt.ylabel('Years of Potential Life Lost Rate')</span>
-<span class="c1">#plt.xlabel('Unhealthy Days')</span>
-<span class="c1">#plt.title('YPLL plotted by Mental and Physical Unhealthy Days colored by year')</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">mudXV</span><span class="p">)):</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">mudXV</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="n">ypllVals</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">keys</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">}</span><span class="se">\n</span><span class="s1">Mental'</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">colors</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+    <span class="n">plt</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">pudXV</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="n">ypllVals</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s1">'Physical'</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">colors</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="n">marker</span><span class="o">=</span><span class="s1">'d'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">ncols</span> <span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">loc</span><span class="o">=</span><span class="s1">'upper center'</span><span class="p">,</span> <span class="n">bbox_to_anchor</span><span class="o">=</span><span class="p">(</span><span class="mf">1.17</span><span class="p">,</span><span class="mf">1.01</span><span class="p">),</span> <span class="n">fontsize</span><span class="o">=</span><span class="s1">'x-small'</span><span class="p">,</span> <span class="n">title</span> <span class="o">=</span> <span class="s1">'Year/Symbol'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">'Years of Potential Life Lost Rate'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">'Unhealthy Days'</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s1">'YPLL plotted by Mental and Physical Unhealthy Days colored by year'</span><span class="p">)</span>
 <span class="c1">#plt.savefig('YPLLbyDays.png', format= 'png', bbox_inches='tight')</span>
 <span class="c1">#plt.show()</span>
 </pre></div>
@@ -8658,22 +8698,409 @@ a.anchor-link {
 </div>
 </div>
 </div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=659252ba">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=89b8d32c">
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [188]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Test KNN/LR</span>
+<span class="c1">#Functions copied from Assignment 7</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">minkowskiDist</span><span class="p">(</span><span class="n">v1</span><span class="p">,</span> <span class="n">v2</span><span class="p">,</span> <span class="n">p</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Assumes v1 and v2 are equal-length arrays of numbers</span>
+<span class="sd">       Returns Minkowski distance of order p between v1 and v2"""</span>
+    <span class="n">dist</span> <span class="o">=</span> <span class="mf">0.0</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">v1</span><span class="p">)):</span>
+        <span class="n">dist</span> <span class="o">+=</span> <span class="nb">abs</span><span class="p">(</span><span class="n">v1</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">-</span> <span class="n">v2</span><span class="p">[</span><span class="n">i</span><span class="p">])</span><span class="o">**</span><span class="n">p</span>
+    <span class="k">return</span> <span class="n">dist</span><span class="o">**</span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="n">p</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">scaleAttrs</span><span class="p">(</span><span class="n">vals</span><span class="p">):</span>
+    <span class="n">vals</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">vals</span><span class="p">)</span>
+    <span class="n">mean</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">vals</span><span class="p">)</span><span class="o">/</span><span class="nb">len</span><span class="p">(</span><span class="n">vals</span><span class="p">)</span>
+    <span class="n">sd</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">std</span><span class="p">(</span><span class="n">vals</span><span class="p">)</span>
+    <span class="n">vals</span> <span class="o">=</span> <span class="n">vals</span> <span class="o">-</span> <span class="n">mean</span>
+    <span class="k">return</span> <span class="n">vals</span><span class="o">/</span><span class="n">sd</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">accuracy</span><span class="p">(</span><span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">,</span> <span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span><span class="p">):</span>
+    <span class="n">numerator</span> <span class="o">=</span> <span class="n">truePos</span> <span class="o">+</span> <span class="n">trueNeg</span>
+    <span class="n">denominator</span> <span class="o">=</span> <span class="n">truePos</span> <span class="o">+</span> <span class="n">trueNeg</span> <span class="o">+</span> <span class="n">falsePos</span> <span class="o">+</span> <span class="n">falseNeg</span>
+    <span class="k">return</span> <span class="n">numerator</span><span class="o">/</span><span class="n">denominator</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">sensitivity</span><span class="p">(</span><span class="n">truePos</span><span class="p">,</span> <span class="n">falseNeg</span><span class="p">):</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">truePos</span><span class="o">/</span><span class="p">(</span><span class="n">truePos</span> <span class="o">+</span> <span class="n">falseNeg</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">ZeroDivisionError</span><span class="p">:</span>
+        <span class="k">return</span> <span class="nb">float</span><span class="p">(</span><span class="s1">'nan'</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">specificity</span><span class="p">(</span><span class="n">trueNeg</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">):</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">trueNeg</span><span class="o">/</span><span class="p">(</span><span class="n">trueNeg</span> <span class="o">+</span> <span class="n">falsePos</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">ZeroDivisionError</span><span class="p">:</span>
+        <span class="k">return</span> <span class="nb">float</span><span class="p">(</span><span class="s1">'nan'</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">posPredVal</span><span class="p">(</span><span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">):</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">truePos</span><span class="o">/</span><span class="p">(</span><span class="n">truePos</span> <span class="o">+</span> <span class="n">falsePos</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">ZeroDivisionError</span><span class="p">:</span>
+        <span class="k">return</span> <span class="nb">float</span><span class="p">(</span><span class="s1">'nan'</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">negPredVal</span><span class="p">(</span><span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span><span class="p">):</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">trueNeg</span><span class="o">/</span><span class="p">(</span><span class="n">trueNeg</span> <span class="o">+</span> <span class="n">falseNeg</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">ZeroDivisionError</span><span class="p">:</span>
+        <span class="k">return</span> <span class="nb">float</span><span class="p">(</span><span class="s1">'nan'</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">getStats</span><span class="p">(</span><span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">,</span> <span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span><span class="p">,</span> <span class="n">toPrint</span> <span class="o">=</span> <span class="kc">True</span><span class="p">):</span>
+    <span class="n">accur</span> <span class="o">=</span> <span class="n">accuracy</span><span class="p">(</span><span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">,</span> <span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span><span class="p">)</span>
+    <span class="n">sens</span> <span class="o">=</span> <span class="n">sensitivity</span><span class="p">(</span><span class="n">truePos</span><span class="p">,</span> <span class="n">falseNeg</span><span class="p">)</span>
+    <span class="n">spec</span> <span class="o">=</span> <span class="n">specificity</span><span class="p">(</span><span class="n">trueNeg</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">)</span>
+    <span class="n">ppv</span> <span class="o">=</span> <span class="n">posPredVal</span><span class="p">(</span><span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">toPrint</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">' Accuracy ='</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">accur</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">' Sensitivity ='</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">sens</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">' Specificity ='</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">spec</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">' Pos. Pred. Val. ='</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">ppv</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">accur</span><span class="p">,</span> <span class="n">sens</span><span class="p">,</span> <span class="n">spec</span><span class="p">,</span> <span class="n">ppv</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">leaveOneOut</span><span class="p">(</span><span class="n">examples</span><span class="p">,</span> <span class="n">method</span><span class="p">,</span> <span class="n">toPrint</span> <span class="o">=</span> <span class="kc">True</span><span class="p">):</span>
+    <span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">,</span> <span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">examples</span><span class="p">)):</span>
+        <span class="n">testCase</span> <span class="o">=</span> <span class="n">examples</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
+        <span class="n">trainingData</span> <span class="o">=</span> <span class="n">examples</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="n">i</span><span class="p">]</span> <span class="o">+</span> <span class="n">examples</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">:]</span>
+        <span class="n">results</span> <span class="o">=</span> <span class="n">method</span><span class="p">(</span><span class="n">trainingData</span><span class="p">,</span> <span class="p">[</span><span class="n">testCase</span><span class="p">])</span>
+        <span class="n">truePos</span> <span class="o">+=</span> <span class="n">results</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+        <span class="n">falsePos</span> <span class="o">+=</span> <span class="n">results</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
+        <span class="n">trueNeg</span> <span class="o">+=</span> <span class="n">results</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span>
+        <span class="n">falseNeg</span> <span class="o">+=</span> <span class="n">results</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span>
+    <span class="k">if</span> <span class="n">toPrint</span><span class="p">:</span>
+        <span class="n">getStats</span><span class="p">(</span><span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">,</span> <span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">,</span> <span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">split80_20</span><span class="p">(</span><span class="n">examples</span><span class="p">):</span>
+    <span class="n">sampleIndices</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">examples</span><span class="p">)),</span>
+                                  <span class="nb">len</span><span class="p">(</span><span class="n">examples</span><span class="p">)</span><span class="o">//</span><span class="mi">5</span><span class="p">)</span>
+    <span class="n">trainingSet</span><span class="p">,</span> <span class="n">testSet</span> <span class="o">=</span> <span class="p">[],</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">examples</span><span class="p">)):</span>
+        <span class="k">if</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">sampleIndices</span><span class="p">:</span>
+            <span class="n">testSet</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">examples</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">trainingSet</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">examples</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+    <span class="k">return</span> <span class="n">trainingSet</span><span class="p">,</span> <span class="n">testSet</span>
+
+<span class="c1"># method is a function that could be k-nn or logistic-regression</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">randomSplits</span><span class="p">(</span><span class="n">examples</span><span class="p">,</span> <span class="n">method</span><span class="p">,</span> <span class="n">numSplits</span><span class="p">,</span> <span class="n">toPrint</span> <span class="o">=</span> <span class="kc">True</span><span class="p">):</span>
+    <span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">,</span> <span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span>
+    <span class="n">random</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">numSplits</span><span class="p">):</span>
+        <span class="n">trainingSet</span><span class="p">,</span> <span class="n">testSet</span> <span class="o">=</span> <span class="n">split80_20</span><span class="p">(</span><span class="n">examples</span><span class="p">)</span>
+        <span class="n">results</span> <span class="o">=</span> <span class="n">method</span><span class="p">(</span><span class="n">trainingSet</span><span class="p">,</span> <span class="n">testSet</span><span class="p">)</span>
+        <span class="n">truePos</span> <span class="o">+=</span> <span class="n">results</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+        <span class="n">falsePos</span> <span class="o">+=</span> <span class="n">results</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
+        <span class="n">trueNeg</span> <span class="o">+=</span> <span class="n">results</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span>
+        <span class="n">falseNeg</span> <span class="o">+=</span> <span class="n">results</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span>
+    <span class="n">getStats</span><span class="p">(</span><span class="n">truePos</span><span class="o">/</span><span class="n">numSplits</span><span class="p">,</span> <span class="n">falsePos</span><span class="o">/</span><span class="n">numSplits</span><span class="p">,</span><span class="n">trueNeg</span><span class="o">/</span><span class="n">numSplits</span><span class="p">,</span> <span class="n">falseNeg</span><span class="o">/</span><span class="n">numSplits</span><span class="p">,</span> <span class="n">toPrint</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">truePos</span><span class="o">/</span><span class="n">numSplits</span><span class="p">,</span> <span class="n">falsePos</span><span class="o">/</span><span class="n">numSplits</span><span class="p">,</span><span class="n">trueNeg</span><span class="o">/</span><span class="n">numSplits</span><span class="p">,</span> <span class="n">falseNeg</span><span class="o">/</span><span class="n">numSplits</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">findKNearest</span><span class="p">(</span><span class="n">example</span><span class="p">,</span> <span class="n">exampleSet</span><span class="p">,</span> <span class="n">k</span><span class="p">):</span>
+    <span class="n">kNearest</span><span class="p">,</span> <span class="n">distances</span> <span class="o">=</span> <span class="p">[],</span> <span class="p">[]</span>
+    <span class="c1">#Build lists containing first k examples and their distances</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">k</span><span class="p">):</span>
+        <span class="n">kNearest</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">exampleSet</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+        <span class="n">distances</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">example</span><span class="o">.</span><span class="n">distance</span><span class="p">(</span><span class="n">exampleSet</span><span class="p">[</span><span class="n">i</span><span class="p">]))</span>
+    <span class="n">maxDist</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">distances</span><span class="p">)</span> <span class="c1">#Get maximum distance</span>
+    <span class="c1">#Look at examples not yet considered</span>
+    <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">exampleSet</span><span class="p">[</span><span class="n">k</span><span class="p">:]:</span>
+        <span class="n">dist</span> <span class="o">=</span> <span class="n">example</span><span class="o">.</span><span class="n">distance</span><span class="p">(</span><span class="n">e</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">dist</span> <span class="o">&lt;</span> <span class="n">maxDist</span><span class="p">:</span>
+            <span class="c1">#replace farther neighbor by this one</span>
+            <span class="n">maxIndex</span> <span class="o">=</span> <span class="n">distances</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="n">maxDist</span><span class="p">)</span>
+            <span class="n">kNearest</span><span class="p">[</span><span class="n">maxIndex</span><span class="p">]</span> <span class="o">=</span> <span class="n">e</span>
+            <span class="n">distances</span><span class="p">[</span><span class="n">maxIndex</span><span class="p">]</span> <span class="o">=</span> <span class="n">dist</span>
+            <span class="n">maxDist</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">distances</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">kNearest</span><span class="p">,</span> <span class="n">distances</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">KNearestClassify</span><span class="p">(</span><span class="n">training</span><span class="p">,</span> <span class="n">testSet</span><span class="p">,</span> <span class="n">label</span><span class="p">,</span> <span class="n">k</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Assumes training &amp; testSet lists of examples, k an int</span>
+<span class="sd">       Predicts whether each example in testSet has label</span>
+<span class="sd">       Returns number of true positives, false positives,</span>
+<span class="sd">          true negatives, and false negatives"""</span>
+    <span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">,</span> <span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">testCase</span> <span class="ow">in</span> <span class="n">testSet</span><span class="p">:</span>
+        <span class="n">nearest</span><span class="p">,</span> <span class="n">distances</span> <span class="o">=</span> <span class="n">findKNearest</span><span class="p">(</span><span class="n">testCase</span><span class="p">,</span> <span class="n">training</span><span class="p">,</span> <span class="n">k</span><span class="p">)</span>
+        <span class="c1">#conduct vote</span>
+        <span class="n">numMatch</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">nearest</span><span class="p">)):</span>
+            <span class="k">if</span> <span class="n">nearest</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">.</span><span class="n">getLabel</span><span class="p">()</span> <span class="o">==</span> <span class="n">label</span><span class="p">:</span>
+                <span class="n">numMatch</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="k">if</span> <span class="n">numMatch</span> <span class="o">&gt;</span> <span class="n">k</span><span class="o">//</span><span class="mi">2</span><span class="p">:</span> <span class="c1">#guess label</span>
+            <span class="k">if</span> <span class="n">testCase</span><span class="o">.</span><span class="n">getLabel</span><span class="p">()</span> <span class="o">==</span> <span class="n">label</span><span class="p">:</span>
+                <span class="n">truePos</span> <span class="o">+=</span> <span class="mi">1</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">falsePos</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="k">else</span><span class="p">:</span> <span class="c1">#guess not label</span>
+            <span class="k">if</span> <span class="n">testCase</span><span class="o">.</span><span class="n">getLabel</span><span class="p">()</span> <span class="o">!=</span> <span class="n">label</span><span class="p">:</span>
+                <span class="n">trueNeg</span> <span class="o">+=</span> <span class="mi">1</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">falseNeg</span> <span class="o">+=</span> <span class="mi">1</span>
+    <span class="k">return</span> <span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">,</span> <span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">applyModel</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">testSet</span><span class="p">,</span> <span class="n">label</span><span class="p">,</span> <span class="n">prob</span> <span class="o">=</span> <span class="mf">0.5</span><span class="p">):</span>
+    <span class="n">testFeatureVecs</span> <span class="o">=</span> <span class="p">[</span><span class="n">e</span><span class="o">.</span><span class="n">getFeatures</span><span class="p">()</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">testSet</span><span class="p">]</span>
+    <span class="n">probs</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">predict_proba</span><span class="p">(</span><span class="n">testFeatureVecs</span><span class="p">)</span>
+    <span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">,</span> <span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span>
+
+    <span class="n">ci</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">model</span><span class="o">.</span><span class="n">classes_</span><span class="p">)</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="n">label</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">probs</span><span class="p">)):</span>
+        <span class="k">if</span> <span class="n">probs</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">ci</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">prob</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">testSet</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">.</span><span class="n">getLabel</span><span class="p">()</span> <span class="o">==</span> <span class="n">label</span><span class="p">:</span>
+                <span class="n">truePos</span> <span class="o">+=</span> <span class="mi">1</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">falsePos</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">testSet</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">.</span><span class="n">getLabel</span><span class="p">()</span> <span class="o">!=</span> <span class="n">label</span><span class="p">:</span>
+                <span class="n">trueNeg</span> <span class="o">+=</span> <span class="mi">1</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">falseNeg</span> <span class="o">+=</span> <span class="mi">1</span>
+    <span class="k">return</span> <span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">,</span> <span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">lr</span><span class="p">(</span><span class="n">trainingData</span><span class="p">,</span> <span class="n">testData</span><span class="p">,</span> <span class="n">prob</span> <span class="o">=</span> <span class="mf">0.5</span><span class="p">):</span>
+    <span class="n">model</span> <span class="o">=</span> <span class="n">buildModel</span><span class="p">(</span><span class="n">trainingData</span><span class="p">,</span> <span class="kc">False</span><span class="p">)</span>
+    <span class="n">results</span> <span class="o">=</span> <span class="n">applyModel</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">testData</span><span class="p">,</span> <span class="s1">'Survived'</span><span class="p">,</span> <span class="n">prob</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">results</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=6e8a6154">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [200]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Convert Data into dataPoint Onjects for KNN and LR modeling</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">dataPoint</span><span class="p">(</span><span class="nb">object</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span><span class="n">region</span><span class="p">,</span> <span class="n">ypll</span><span class="p">,</span> <span class="n">mud</span><span class="p">,</span> <span class="n">pud</span><span class="p">,</span><span class="n">year</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_region</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">region</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_ypll</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">ypll</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_mud</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">mud</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_pud</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">pud</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_year</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">year</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">year</span> <span class="o">&gt;</span> <span class="mi">2019</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_label</span> <span class="o">=</span> <span class="kc">True</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_label</span> <span class="o">=</span> <span class="kc">False</span>
+
+        <span class="c1">#Feature vector includes tenure and salary</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_features</span> <span class="o">=</span> <span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">_ypll</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_mud</span><span class="p">,</span><span class="bp">self</span><span class="o">.</span><span class="n">_pud</span><span class="p">]</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">getYPLL</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_ypll</span>
+    
+    <span class="k">def</span><span class="w"> </span><span class="nf">getMUD</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_mud</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">getPUD</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_pud</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">getYear</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_year</span>
+    
+    <span class="k">def</span><span class="w"> </span><span class="nf">getLabel</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_label</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">getFeatures</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_features</span><span class="p">[:]</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">distance</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">other</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">minkowskiDist</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">getFeatures</span><span class="p">()[:],</span> <span class="n">other</span><span class="o">.</span><span class="n">getFeatures</span><span class="p">()[:],</span> <span class="mi">2</span><span class="p">)</span>
+    
+    <span class="k">def</span><span class="w"> </span><span class="fm">__str__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">getYear</span><span class="p">()</span><span class="si">}</span><span class="s1">-</span><span class="se">\n\t</span><span class="s1">YPLL: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">getYPLL</span><span class="p">()</span><span class="si">}</span><span class="s1"> yrs</span><span class="se">\n\t</span><span class="s1">Mental: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">getMUD</span><span class="p">()</span><span class="si">}</span><span class="s1"> days</span><span class="se">\n\t</span><span class="s1">Physical: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">getPUD</span><span class="p">()</span><span class="si">}</span><span class="s1"> days</span><span class="se">\n\t</span><span class="s1">later than 2019: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">getLabel</span><span class="p">()</span><span class="si">}</span><span class="s1">'</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">genDataPoints</span><span class="p">(</span><span class="n">regionData</span><span class="p">,</span><span class="n">xVals</span><span class="p">):</span>
+    <span class="n">dPs</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">keys</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">xVals</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">keys</span><span class="p">:</span>
+        <span class="k">for</span> <span class="n">vals</span> <span class="ow">in</span> <span class="n">regionData</span><span class="p">[</span><span class="nb">str</span><span class="p">(</span><span class="n">k</span><span class="p">)]:</span>
+            <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">vals</span><span class="p">[</span><span class="mi">1</span><span class="p">])):</span>
+                <span class="n">dPs</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">dataPoint</span><span class="p">(</span><span class="n">vals</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span><span class="n">vals</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="n">i</span><span class="p">][</span><span class="mi">0</span><span class="p">],</span><span class="n">vals</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="n">i</span><span class="p">][</span><span class="mi">1</span><span class="p">],</span><span class="n">vals</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="n">i</span><span class="p">][</span><span class="mi">2</span><span class="p">],</span><span class="n">k</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">dPs</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=16711dfc">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [190]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1">#Convert List of data into dataPoints</span>
+
+<span class="n">dPList</span> <span class="o">=</span> <span class="n">genDataPoints</span><span class="p">(</span><span class="n">regionData</span><span class="p">,</span><span class="n">xVals</span><span class="p">)</span>
+        
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=62bbe58e">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">random</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">]:</span>
+      <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'k = </span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+      <span class="n">trainingData</span><span class="p">,</span> <span class="n">testData</span> <span class="o">=</span> <span class="n">split80_20</span><span class="p">(</span><span class="n">dPList</span><span class="p">)</span>
+
+      <span class="n">knn</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">trainingData</span><span class="p">,</span> <span class="n">testData</span><span class="p">:</span>\
+                  <span class="n">KNearestClassify</span><span class="p">(</span><span class="n">trainingData</span><span class="p">,</span> <span class="n">testData</span><span class="p">,</span>
+                                    <span class="mi">0</span><span class="p">,</span><span class="n">k</span><span class="p">)</span>
+      <span class="n">numSplits</span> <span class="o">=</span> <span class="mi">10</span>
+      <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Average of </span><span class="si">{</span><span class="n">numSplits</span><span class="si">}</span><span class="s1">, 80/20 splits using KNN (k=</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s1">)'</span><span class="p">)</span>
+      <span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">,</span> <span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span> <span class="o">=</span>\
+            <span class="n">randomSplits</span><span class="p">(</span><span class="n">dPList</span><span class="p">,</span> <span class="n">knn</span><span class="p">,</span> <span class="n">numSplits</span><span class="p">)</span>
+
+      <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Average of LOO testing using KNN (k=</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s1">)'</span><span class="p">)</span>
+      <span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">,</span> <span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span> <span class="o">=</span>\
+            <span class="n">leaveOneOut</span><span class="p">(</span><span class="n">dPList</span><span class="p">,</span> <span class="n">knn</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=01d09da9">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [225]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">sklearn.linear_model</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">sk</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">scaledData</span><span class="p">(</span><span class="n">dataDict</span><span class="p">):</span>
+    <span class="n">scaledDict</span> <span class="o">=</span> <span class="n">dataDict</span>
+    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">scaledDict</span><span class="o">.</span><span class="n">keys</span><span class="p">():</span>
+        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">dataDict</span><span class="p">[</span><span class="n">k</span><span class="p">])):</span>
+                <span class="k">if</span> <span class="n">i</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+                    <span class="n">scaledDict</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">scaleAttrs</span><span class="p">([</span><span class="nb">float</span><span class="p">(</span><span class="n">d</span><span class="p">)</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">scaledDict</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="n">i</span><span class="p">]])</span>
+                    <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">scaledDict</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="n">i</span><span class="p">])):</span> 
+                        <span class="k">if</span> <span class="n">scaledDict</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="n">i</span><span class="p">][</span><span class="n">j</span><span class="p">]</span> <span class="o">!=</span> <span class="kc">None</span><span class="p">:</span>
+                            <span class="n">scaledDict</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="n">i</span><span class="p">][</span><span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">scaledDict</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="n">i</span><span class="p">][</span><span class="n">j</span><span class="p">])</span>
+    <span class="k">return</span> <span class="n">scaledDict</span>
+            
+
+<span class="k">def</span><span class="w"> </span><span class="nf">genScaledDataPoints</span><span class="p">(</span><span class="n">regionData</span><span class="p">,</span><span class="n">xVals</span><span class="p">):</span>
+    <span class="n">dPs</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">keys</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">xVals</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">keys</span><span class="p">:</span>
+        <span class="k">for</span> <span class="n">vals</span> <span class="ow">in</span> <span class="n">regionData</span><span class="p">[</span><span class="nb">str</span><span class="p">(</span><span class="n">k</span><span class="p">)]:</span>
+            <span class="n">ypll</span><span class="p">,</span><span class="n">mud</span><span class="p">,</span><span class="n">pud</span> <span class="o">=</span> <span class="p">[],[],[]</span>
+            <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">vals</span><span class="p">[</span><span class="mi">1</span><span class="p">])):</span>
+                <span class="n">ypll</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">vals</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="n">i</span><span class="p">][</span><span class="mi">0</span><span class="p">])</span>
+                <span class="n">dPs</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">dataPoint</span><span class="p">(</span><span class="n">vals</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span><span class="n">vals</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="n">i</span><span class="p">][</span><span class="mi">0</span><span class="p">],</span><span class="n">vals</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="n">i</span><span class="p">][</span><span class="mi">1</span><span class="p">],</span><span class="n">vals</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="n">i</span><span class="p">][</span><span class="mi">2</span><span class="p">],</span><span class="n">k</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">dPs</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">buildModel</span><span class="p">(</span><span class="n">examples</span><span class="p">,</span> <span class="n">toPrint</span> <span class="o">=</span> <span class="kc">True</span><span class="p">):</span>
+    <span class="n">featureVecs</span><span class="p">,</span> <span class="n">labels</span> <span class="o">=</span> <span class="p">[],[]</span>
+    <span class="n">featureNames</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'Tenure'</span><span class="p">,</span> <span class="s1">'Salary'</span><span class="p">]</span>
+    <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">examples</span><span class="p">:</span>
+        <span class="n">featureVecs</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">e</span><span class="o">.</span><span class="n">getFeatures</span><span class="p">())</span>
+        <span class="n">labels</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">e</span><span class="o">.</span><span class="n">getLabel</span><span class="p">())</span>
+    <span class="n">LogisticRegression</span> <span class="o">=</span> <span class="n">sk</span><span class="o">.</span><span class="n">LogisticRegression</span>
+    <span class="n">model</span> <span class="o">=</span> <span class="n">LogisticRegression</span><span class="p">(</span><span class="n">max_iter</span><span class="o">=</span><span class="mi">500</span><span class="p">)</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">featureVecs</span><span class="p">,</span> <span class="n">labels</span><span class="p">)</span>
+
+
+    <span class="k">if</span> <span class="n">toPrint</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">'model.classes_ ='</span><span class="p">,</span> <span class="n">model</span><span class="o">.</span><span class="n">classes_</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">model</span><span class="o">.</span><span class="n">coef_</span><span class="p">)):</span>
+            <span class="nb">print</span><span class="p">(</span><span class="s1">'For label'</span><span class="p">,</span> <span class="n">model</span><span class="o">.</span><span class="n">classes_</span><span class="p">[</span><span class="mi">1</span><span class="p">])</span>
+            <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">model</span><span class="o">.</span><span class="n">coef_</span><span class="p">[</span><span class="n">i</span><span class="p">])):</span>
+                <span class="nb">print</span><span class="p">(</span><span class="s1">'   '</span><span class="p">,</span> <span class="n">featureNames</span><span class="p">[</span><span class="n">j</span><span class="p">],</span><span class="s1">'='</span><span class="p">,</span>
+                      <span class="n">model</span><span class="o">.</span><span class="n">coef_</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="n">j</span><span class="p">])</span>
+    <span class="k">return</span> <span class="n">model</span>
+
+<span class="n">lr</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">trainingData</span><span class="p">,</span> <span class="n">testData</span><span class="p">,</span> <span class="n">prob</span><span class="o">=</span><span class="mf">0.5</span><span class="p">:</span> <span class="n">applyModel</span><span class="p">(</span>
+      <span class="n">buildModel</span><span class="p">(</span><span class="n">trainingData</span><span class="p">,</span> <span class="kc">False</span><span class="p">),</span>
+      <span class="n">testData</span><span class="p">,</span>
+      <span class="kc">True</span><span class="p">,</span>
+      <span class="n">prob</span>
+<span class="p">)</span>
+
+<span class="n">scaleData</span> <span class="o">=</span> <span class="n">scaledData</span><span class="p">(</span><span class="n">all_Data</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=23249a44">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [226]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">regionDataScaled</span> <span class="o">=</span> <span class="n">sortDataIntoRegions</span><span class="p">(</span><span class="n">scaleData</span><span class="p">,</span> <span class="n">regions</span><span class="p">)</span>
+
+<span class="n">dPListScaled</span> <span class="o">=</span> <span class="n">genScaledDataPoints</span><span class="p">(</span><span class="n">regionDataScaled</span><span class="p">,</span><span class="n">xVals</span><span class="p">)</span>
+
+<span class="n">random</span><span class="o">.</span><span class="n">seed</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="n">custTrainingData</span><span class="p">,</span> <span class="n">cusTestData</span> <span class="o">=</span> <span class="n">split80_20</span><span class="p">(</span><span class="n">dPListScaled</span><span class="p">)</span>
+<span class="n">numSplits</span> <span class="o">=</span> <span class="mi">10</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Average of'</span><span class="p">,</span> <span class="n">numSplits</span><span class="p">,</span> <span class="s1">'80/20 splits LR'</span><span class="p">)</span>
+<span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">,</span> <span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span> <span class="o">=</span>\
+      <span class="n">randomSplits</span><span class="p">(</span><span class="n">dPListScaled</span><span class="p">,</span> <span class="n">lr</span><span class="p">,</span> <span class="n">numSplits</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Average of LOO testing using LR'</span><span class="p">)</span>
+<span class="n">truePos</span><span class="p">,</span> <span class="n">falsePos</span><span class="p">,</span> <span class="n">trueNeg</span><span class="p">,</span> <span class="n">falseNeg</span> <span class="o">=</span>\
+      <span class="n">leaveOneOut</span><span class="p">(</span><span class="n">dPListScaled</span><span class="p">,</span> <span class="n">lr</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Average of 10 80/20 splits LR
+ Accuracy = 0.63
+ Sensitivity = 0.0
+ Specificity = 1.0
+ Pos. Pred. Val. = nan
+Average of LOO testing using LR
+ Accuracy = 0.625
+ Sensitivity = 0.0
+ Specificity = 1.0
+ Pos. Pred. Val. = nan
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2cc4d12f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Coefficient-Analysis">Coefficient Analysis<a class="anchor-link" href="#Coefficient-Analysis">¶</a></h1><p>The data.....</p>
-<table>
-<tr>
-<th> Mean YPLL by Unhealthy Days </th>
-</tr>
-<tr>
-<td><image src="./plots/YPLLbyDays.png"/></td>
-</tr>
-</table>
+<h1 id="Results">Results<a class="anchor-link" href="#Results">¶</a></h1><p>The inital graphing in Figure 1 and Figure 2 show a pretty obvious trend: up. However, there is something interesting about the relational trends too. The K-Nearest Neighbor Classification modeling showed that the data can be trained to be roughly 70% accurate in predicting post-covid data points, while that range only makes up 25% of the dataset. This offers evidence that there is a measurable difference in the outcomes from pre-covid to post-covid. Further, when looking at the trends in the split-range data, Figure 4, the YPLL is trending downwards going into 2018. The 2018-2025 data shows an inversion of that trend. It is also worth noting that the Mentally Unhealthy Days shows the closest to a linear relationship with time, representing a consistent trend upwards, especially in the second half of the split-range. Looking at Figure 5, as well, reveals insight into the trend. The diamond to circle relationship can be traced through the years (basically left to right) by color, and it shows that the gap between mental health and physical health has widened. In the early 10s, the mental and unhealthy days sat fairly close together. They moved closer together heading towards 2019, and then seperated, signficantly, after then. These findings seem to support the theories of the research upon which it is based, pointing towards the conclusion that the lockdowns caused a measurable negative effect on mental health in Indiana, and have led to higher YPLL rates, while accomplishing nothing to mitigate mortality rates during their enforcement.</p>
 </div>
 </div>
 </div>
@@ -8684,7 +9111,17 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="References">References<a class="anchor-link" href="#References">¶</a></h1><p>Regions: <a href="https://www.in.gov/dA/7145c05637/DWD_Region_Map.pdf?language_id=1">https://www.in.gov/dA/7145c05637/DWD_Region_Map.pdf?language_id=1</a></p>
+<h1 id="References">References<a class="anchor-link" href="#References">¶</a></h1><pre><code>Fuss, F. K., Weizman, Y., &amp; Tan, A. M. (2021). Covid-19 pandemic: How effective are preventive control measures and is a complete lockdown justified? A comparison of countries and states. COVID, 2(1), 18–46. https://doi.org/10.3390/covid2010003 
+
+Indiana Department of Workforce Development. (2026, March 23). Regional Maps. https://www.in.gov/dA/7145c05637/DWD_Region_Map.pdf 
+
+Murata, S., Rezeppa, T., Thoma, B., Marengo, L., Krancevich, K., Chiyka, E., Hayes, B., Goodfriend, E., Deal, M., Zhong, Y., Brummit, B., Coury, T., Riston, S., Brent, D. A., &amp; Melhem, N. M. (2020). The psychiatric sequelae of the COVID‐19 pandemic in adolescents, adults, and health care workers. Depression and Anxiety, 38(2), 233–246. https://doi.org/10.1002/da.23120 
+
+Serrano‐Alarcón, M., Kentikelenis, A., Mckee, M., &amp; Stuckler, D. (2021). Impact of Covid‐19 lockdowns on Mental Health: Evidence from a quasi‐natural experiment in England and Scotland. Health Economics, 31(2), 284–296. https://doi.org/10.1002/hec.4453 
+
+University of Wisconsin Population Health Institute. (2026). How healthy is your county?: County health rankings. County Health Rankings &amp; Roadmaps. https://www.countyhealthrankings.org/ 
+
+Woods, T. E., &amp; Bhattacharya, J. (2023). Diary of a psychosis: How public health disgraced itself during covid Mania. The Libertarian Institute. </code></pre>
 </div>
 </div>
 </div>
